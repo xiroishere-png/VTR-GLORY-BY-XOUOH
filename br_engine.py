@@ -1,9 +1,9 @@
 # +==========================================================================+
 # |                           ENCRYPTED BY PYCRYPT                           |
 # +--------------------------------------------------------------------------+
-# |  Architect      : @Xouoh                                                 |
+# |  Architect      : @Itz_Jahid_X                                           |
 # |  Organization   : PYCRYPT                                                |
-# |  Protection     : VTR-SHIELD v5.0 [4-SHELL POLYMORPHIC]                  |
+# |  Protection     : JXE-SHIELD v5.0 [4-SHELL POLYMORPHIC]                  |
 # |  Cipher Suite   : RC4-2048 + Feistel-64 + ChaCha-ARX + S-Box             |
 # |  Build ID       : 5850F99A5829                                           |
 # |  Timestamp      : 2026-12-18 13:34:21 UTC                                |
